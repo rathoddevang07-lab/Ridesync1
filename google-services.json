@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "37046778885",
+    "project_id": "riders-4af4d",
+    "storage_bucket": "riders-4af4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:37046778885:android:bcec11cf00c22f7229306c",
+        "android_client_info": {
+          "package_name": "Com.ridersync.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyGvpwT_GTUP5Fpucn9J35C0glAE5x-YY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
